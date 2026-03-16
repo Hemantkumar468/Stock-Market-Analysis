@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stock Market Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar - Stock List -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>Stock Dashboard</h1>
+      </div>
+      <div id="stockList" class="stock-list"></div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+      <header class="header">
+        <div class="symbol-info">
+          <h2 id="symbol">AAPL</h2>
+          <span id="livePrice" class="price">--</span>
+        </div>
+        <div class="range-buttons">
+          <button class="range-btn active" data-range="1mo">1M</button>
+          <button class="range-btn" data-range="3mo">3M</button>
+          <button class="range-btn" data-range="1y">1Y</button>
+          <button class="range-btn" data-range="5y">5Y</button>
+        </div>
+      </header>
+
+      <section class="chart-section">
+        <canvas id="priceChart"></canvas>
+      </section>
+
+      <section class="details-section" id="details">
+        <!-- Filled by JS -->
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stock Market Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar - Stock List -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>Stock Dashboard</h1>
+      </div>
+      <div id="stockList" class="stock-list"></div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+      <header class="header">
+        <div class="symbol-info">
+          <h2 id="symbol">AAPL</h2>
+          <span id="livePrice" class="price">--</span>
+        </div>
+        <div class="range-buttons">
+          <button class="range-btn active" data-range="1mo">1M</button>
+          <button class="range-btn" data-range="3mo">3M</button>
+          <button class="range-btn" data-range="1y">1Y</button>
+          <button class="range-btn" data-range="5y">5Y</button>
+        </div>
+      </header>
+
+      <section class="chart-section">
+        <canvas id="priceChart"></canvas>
+      </section>
+
+      <section class="details-section" id="details">
+        <!-- Filled by JS -->
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
